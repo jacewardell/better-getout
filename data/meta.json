@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T21:45:11.745Z",
+  "generatedAt": "2026-11-28T20:39:52.453Z",
   "marketCount": 35,
-  "venueCount": 1526,
+  "venueCount": 1528,
   "markets": [
     {
       "slug": "az",
@@ -64,7 +64,7 @@
       "name": "Florida Emerald Coast",
       "state": "Florida",
       "city": "Destin",
-      "venueCount": 27,
+      "venueCount": 28,
       "price": "$44.95"
     },
     {
@@ -88,7 +88,7 @@
       "name": "Florida Tampa / St. Pete",
       "state": "Florida",
       "city": "Tampa",
-      "venueCount": 44,
+      "venueCount": 45,
       "price": "$44.95"
     },
     {
