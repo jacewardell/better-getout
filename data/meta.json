@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T21:02:39.836Z",
+  "generatedAt": "2026-12-01T03:22:47.529Z",
   "marketCount": 35,
-  "venueCount": 1528,
+  "venueCount": 1532,
   "markets": [
     {
       "slug": "az",
@@ -32,7 +32,7 @@
       "name": "California Los Angeles",
       "state": "California",
       "city": "Los Angeles",
-      "venueCount": 28,
+      "venueCount": 29,
       "price": "$74.95"
     },
     {
@@ -40,7 +40,7 @@
       "name": "California Northern",
       "state": "California",
       "city": "Sacramento",
-      "venueCount": 54,
+      "venueCount": 55,
       "price": "$39.95"
     },
     {
@@ -72,7 +72,7 @@
       "name": "Florida Orlando",
       "state": "Florida",
       "city": "Orlando",
-      "venueCount": 32,
+      "venueCount": 35,
       "price": "$64.95"
     },
     {
@@ -240,7 +240,7 @@
       "name": "Texas Austin",
       "state": "Texas",
       "city": "Austin",
-      "venueCount": 42,
+      "venueCount": 41,
       "price": "$49.95"
     },
     {
