@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T11:28:27.363Z",
+  "generatedAt": "2026-12-03T15:24:13.633Z",
   "marketCount": 35,
-  "venueCount": 1534,
+  "venueCount": 1532,
   "markets": [
     {
       "slug": "az",
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 158,
+      "venueCount": 156,
       "price": "$54.95"
     },
     {
