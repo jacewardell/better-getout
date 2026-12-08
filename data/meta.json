@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T21:00:31.325Z",
+  "generatedAt": "2026-12-08T02:42:47.797Z",
   "marketCount": 35,
-  "venueCount": 1530,
+  "venueCount": 1531,
   "markets": [
     {
       "slug": "az",
@@ -60,7 +60,7 @@
       "price": "$44.95"
     },
     {
-      "slug": "ec",
+      "slug": "fl-ec",
       "name": "Florida Emerald Coast",
       "state": "Florida",
       "city": "Destin",
@@ -104,7 +104,7 @@
       "name": "Idaho",
       "state": "Idaho",
       "city": "Boise",
-      "venueCount": 72,
+      "venueCount": 73,
       "price": "$64.95"
     },
     {
@@ -248,7 +248,7 @@
       "name": "Texas DFW",
       "state": "Texas",
       "city": "Dallas",
-      "venueCount": 75,
+      "venueCount": 76,
       "price": "$64.95"
     },
     {
@@ -256,7 +256,7 @@
       "name": "Texas Houston",
       "state": "Texas",
       "city": "Houston",
-      "venueCount": 57,
+      "venueCount": 56,
       "price": "$64.95"
     },
     {
