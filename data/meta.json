@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T02:42:47.797Z",
+  "generatedAt": "2026-12-08T23:51:14.773Z",
   "marketCount": 35,
-  "venueCount": 1531,
+  "venueCount": 1533,
   "markets": [
     {
       "slug": "az",
@@ -208,7 +208,7 @@
       "name": "Philadelphia",
       "state": "Pennsylvania",
       "city": "Philadelphia",
-      "venueCount": 34,
+      "venueCount": 35,
       "price": "$69.95"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 155,
+      "venueCount": 156,
       "price": "$54.95"
     },
     {
