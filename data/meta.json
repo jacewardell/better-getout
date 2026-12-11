@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T03:49:43.602Z",
+  "generatedAt": "2026-12-11T06:17:16.755Z",
   "marketCount": 35,
-  "venueCount": 1527,
+  "venueCount": 1530,
   "markets": [
     {
       "slug": "az",
@@ -80,7 +80,7 @@
       "name": "Florida South",
       "state": "Florida",
       "city": "Miami",
-      "venueCount": 26,
+      "venueCount": 27,
       "price": "$49.95"
     },
     {
@@ -104,7 +104,7 @@
       "name": "Idaho",
       "state": "Idaho",
       "city": "Boise",
-      "venueCount": 73,
+      "venueCount": 74,
       "price": "$64.95"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 156,
+      "venueCount": 157,
       "price": "$54.95"
     },
     {
