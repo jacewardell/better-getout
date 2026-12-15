@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T04:03:37.645Z",
+  "generatedAt": "2026-12-15T10:26:34.564Z",
   "marketCount": 35,
-  "venueCount": 1535,
+  "venueCount": 1536,
   "markets": [
     {
       "slug": "az",
@@ -192,7 +192,7 @@
       "name": "Oklahoma",
       "state": "Oklahoma",
       "city": "Oklahoma City",
-      "venueCount": 37,
+      "venueCount": 38,
       "price": "$49.95"
     },
     {
