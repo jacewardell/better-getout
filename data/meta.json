@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T10:26:34.564Z",
+  "generatedAt": "2026-12-16T06:13:01.810Z",
   "marketCount": 35,
-  "venueCount": 1536,
+  "venueCount": 1535,
   "markets": [
     {
       "slug": "az",
@@ -128,7 +128,7 @@
       "name": "Kentucky",
       "state": "Kentucky",
       "city": "Frankfort",
-      "venueCount": 36,
+      "venueCount": 35,
       "price": "$39.95"
     },
     {
