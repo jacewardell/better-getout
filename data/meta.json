@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T18:08:53.860Z",
+  "generatedAt": "2026-12-18T17:56:56.803Z",
   "marketCount": 35,
-  "venueCount": 1535,
+  "venueCount": 1536,
   "markets": [
     {
       "slug": "az",
@@ -64,7 +64,7 @@
       "name": "Florida Emerald Coast",
       "state": "Florida",
       "city": "Destin",
-      "venueCount": 28,
+      "venueCount": 29,
       "price": "$44.95"
     },
     {
