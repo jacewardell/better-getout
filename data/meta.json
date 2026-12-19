@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:56:56.803Z",
+  "generatedAt": "2026-12-19T17:24:37.414Z",
   "marketCount": 35,
   "venueCount": 1536,
   "markets": [
@@ -16,7 +16,7 @@
       "name": "Arkansas",
       "state": "Arkansas",
       "city": "Little Rock",
-      "venueCount": 24,
+      "venueCount": 23,
       "price": "$44.95"
     },
     {
@@ -136,7 +136,7 @@
       "name": "Las Vegas",
       "state": "Nevada",
       "city": "Las Vegas",
-      "venueCount": 45,
+      "venueCount": 46,
       "price": "$44.95"
     },
     {
