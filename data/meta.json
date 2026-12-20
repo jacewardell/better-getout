@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T17:24:37.414Z",
+  "generatedAt": "2026-12-20T17:33:52.276Z",
   "marketCount": 35,
-  "venueCount": 1536,
+  "venueCount": 1538,
   "markets": [
     {
       "slug": "az",
@@ -104,7 +104,7 @@
       "name": "Idaho",
       "state": "Idaho",
       "city": "Boise",
-      "venueCount": 74,
+      "venueCount": 75,
       "price": "$64.95"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 157,
+      "venueCount": 158,
       "price": "$54.95"
     },
     {
