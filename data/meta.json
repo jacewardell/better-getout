@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:33:52.276Z",
+  "generatedAt": "2026-12-21T21:22:34.876Z",
   "marketCount": 35,
   "venueCount": 1538,
   "markets": [
@@ -56,7 +56,7 @@
       "name": "Colorado",
       "state": "Colorado",
       "city": "Denver",
-      "venueCount": 76,
+      "venueCount": 77,
       "price": "$44.95"
     },
     {
@@ -104,7 +104,7 @@
       "name": "Idaho",
       "state": "Idaho",
       "city": "Boise",
-      "venueCount": 75,
+      "venueCount": 74,
       "price": "$64.95"
     },
     {
@@ -136,7 +136,7 @@
       "name": "Las Vegas",
       "state": "Nevada",
       "city": "Las Vegas",
-      "venueCount": 46,
+      "venueCount": 47,
       "price": "$44.95"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 158,
+      "venueCount": 157,
       "price": "$54.95"
     },
     {
