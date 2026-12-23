@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T19:45:25.759Z",
+  "generatedAt": "2026-12-23T19:24:23.895Z",
   "marketCount": 35,
-  "venueCount": 1538,
+  "venueCount": 1540,
   "markets": [
     {
       "slug": "az",
@@ -120,7 +120,7 @@
       "name": "Kansas City",
       "state": "Missouri",
       "city": "Kansas City",
-      "venueCount": 66,
+      "venueCount": 67,
       "price": "$59.95"
     },
     {
@@ -136,7 +136,7 @@
       "name": "Las Vegas",
       "state": "Nevada",
       "city": "Las Vegas",
-      "venueCount": 47,
+      "venueCount": 48,
       "price": "$44.95"
     },
     {
@@ -176,7 +176,7 @@
       "name": "North Carolina",
       "state": "North Carolina",
       "city": "Raleigh",
-      "venueCount": 41,
+      "venueCount": 40,
       "price": "$39.95"
     },
     {
@@ -264,7 +264,7 @@
       "name": "Texas San Antonio",
       "state": "Texas",
       "city": "San Antonio",
-      "venueCount": 37,
+      "venueCount": 38,
       "price": "$69.95"
     },
     {
