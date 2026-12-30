@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T20:33:26.278Z",
+  "generatedAt": "2026-12-30T23:39:14.407Z",
   "marketCount": 35,
-  "venueCount": 1547,
+  "venueCount": 1545,
   "markets": [
     {
       "slug": "az",
       "name": "Arizona",
       "state": "Arizona",
       "city": "Phoenix",
-      "venueCount": 63,
+      "venueCount": 64,
       "price": "$69.95"
     },
     {
@@ -56,7 +56,7 @@
       "name": "Colorado",
       "state": "Colorado",
       "city": "Denver",
-      "venueCount": 78,
+      "venueCount": 76,
       "price": "$49.95"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Utah",
       "state": "Utah",
       "city": "Salt Lake City",
-      "venueCount": 157,
+      "venueCount": 156,
       "price": "$59.95"
     },
     {
