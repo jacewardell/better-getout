@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T23:39:14.407Z",
+  "generatedAt": "2026-12-31T20:19:47.782Z",
   "marketCount": 35,
-  "venueCount": 1545,
+  "venueCount": 1547,
   "markets": [
     {
       "slug": "az",
@@ -72,7 +72,7 @@
       "name": "Florida Orlando",
       "state": "Florida",
       "city": "Orlando",
-      "venueCount": 39,
+      "venueCount": 41,
       "price": "$69.95"
     },
     {
