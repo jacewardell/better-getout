@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T20:19:47.782Z",
+  "generatedAt": "2027-01-01T20:37:39.275Z",
   "marketCount": 35,
-  "venueCount": 1547,
+  "venueCount": 1544,
   "markets": [
     {
       "slug": "az",
@@ -72,7 +72,7 @@
       "name": "Florida Orlando",
       "state": "Florida",
       "city": "Orlando",
-      "venueCount": 41,
+      "venueCount": 42,
       "price": "$69.95"
     },
     {
@@ -120,7 +120,7 @@
       "name": "Kansas City",
       "state": "Missouri",
       "city": "Kansas City",
-      "venueCount": 67,
+      "venueCount": 66,
       "price": "$64.95"
     },
     {
@@ -240,7 +240,7 @@
       "name": "Texas Austin",
       "state": "Texas",
       "city": "Austin",
-      "venueCount": 41,
+      "venueCount": 40,
       "price": "$54.95"
     },
     {
@@ -248,7 +248,7 @@
       "name": "Texas DFW",
       "state": "Texas",
       "city": "Dallas",
-      "venueCount": 76,
+      "venueCount": 75,
       "price": "$69.95"
     },
     {
@@ -256,7 +256,7 @@
       "name": "Texas Houston",
       "state": "Texas",
       "city": "Houston",
-      "venueCount": 56,
+      "venueCount": 55,
       "price": "$69.95"
     },
     {
